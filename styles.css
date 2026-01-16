@@ -1330,3 +1330,55 @@ body {
     padding-left: 0;
   }
 }
+/* =====================
+   Theme Toggle Button
+===================== */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid #e5e5e5;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 12px;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #f2f2f2;
+}
+
+/* =====================
+   Dark Mode Variables
+===================== */
+body.dark-mode {
+  --background: #0f1115;
+  --foreground: #f5f5f5;
+  --card: #161a22;
+  --border: #2a2f3a;
+  --secondary: #1c2230;
+}
+
+/* Apply background & text */
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Cards */
+body.dark-mode .glass-card {
+  background: rgba(22, 26, 34, 0.95);
+  border-color: #2a2f3a;
+}
+
+/* Header */
+body.dark-mode .header {
+  background: rgba(15, 17, 21, 0.95);
+  border-bottom: 1px solid #2a2f3a;
+}
+
+/* Sidebar */
+body.dark-mode .erp-sidebar {
+  background: #0f1115;
+  border-right: 1px solid #2a2f3a;
+}
